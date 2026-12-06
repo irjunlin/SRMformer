@@ -123,4 +123,4 @@ Following standard single image deraining evaluation protocols, all PSNR and SSI
 
 ## Acknowledgement
 
-Our implementation builds upon [Restormer](https://github.com/swz30/Restormer), [BasicSR](https://github.com/XPixelGroup/BasicSR), [DRSformer](https://github.com/cschenxiang/DRSformer), and [NeRD-Rain](https://github.com/cschenxiang/NeRD-Rain). We thank the authors for making their code and evaluation scripts publicly available.
+Our implementation builds upon [Restormer](https://github.com/swz30/Restormer), [NeRD-Rain](https://github.com/cschenxiang/NeRD-Rain), and [LSKNet](https://github.com/zcablii/LSKNet). We thank the authors for making their code and evaluation scripts publicly available.
